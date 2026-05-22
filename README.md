@@ -208,7 +208,7 @@ api-financeiro/
 │   │   └── response/       # DTOs de saída
 │   ├── exception/          # Tratamento de exceções
 │   ├── security/           # Configuração de segurança JWT
-│   �── ApiFinanceiroApplication.java
+│   └── ApiFinanceiroApplication.java
 ├── src/main/resources/
 │   ├── application.yml     # Configurações principais
 │   ├── application-dev.yml # Configurações de desenvolvimento
